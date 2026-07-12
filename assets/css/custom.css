@@ -38,7 +38,12 @@
 
 .katex-display {
   overflow-x: auto;
-  overflow-y: hidden;
+  overflow-y: visible;
+}
+
+/* Horizontal scrolling clips KaTeX glyph overhangs such as underbraces. */
+.katex-display > .katex {
+  padding-bottom: 0.5rem;
 }
 
 .katex-display[data-overflows] {
