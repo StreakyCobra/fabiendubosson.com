@@ -30,7 +30,7 @@
   height: auto;
 }
 
-[class~="hx:overflow-hidden"] > [class~="hx:whitespace-nowrap"] {
+.breadcrumbs > [class~="hx:whitespace-nowrap"] {
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
