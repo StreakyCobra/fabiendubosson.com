@@ -29,3 +29,14 @@
   max-width: 100% !important;
   height: auto;
 }
+
+[class~="hx:overflow-hidden"] > [class~="hx:whitespace-nowrap"] {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+}
