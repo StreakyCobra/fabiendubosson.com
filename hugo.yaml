@@ -1,6 +1,6 @@
 baseURL: "https://fabiendubosson.com"
 title: "Fabien Dubosson"
-languageCode: "en"
+locale: "en"
 
 module:
   imports:
