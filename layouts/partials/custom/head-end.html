@@ -1,2 +1,23 @@
 <script defer data-domain="fabiendubosson.com" src="https://s.fabiendubosson.com/js/script.file-downloads.hash.outbound-links.js"></script>
 <script>window.plausible = window.plausible || function() { (window.plausible.q = window.plausible.q || []).push(arguments) }</script>
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const formulas = document.querySelectorAll(".katex-display")
+    if (formulas.length === 0) return
+
+    const updateOverflow = () => {
+      formulas.forEach((formula) => {
+        const overflows = formula.scrollWidth > formula.clientWidth + 1
+        formula.toggleAttribute("data-overflows", overflows)
+        if (overflows) {
+          formula.tabIndex = 0
+        } else {
+          formula.removeAttribute("tabindex")
+        }
+      })
+    }
+
+    new ResizeObserver(updateOverflow).observe(document.documentElement)
+    updateOverflow()
+  })
+</script>

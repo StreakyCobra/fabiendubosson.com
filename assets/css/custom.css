@@ -40,3 +40,37 @@
   overflow-x: auto;
   overflow-y: hidden;
 }
+
+.katex-display[data-overflows] {
+  border-bottom: 1px solid rgb(107 114 128 / 50%);
+  padding-bottom: 0.5rem;
+  scrollbar-color: rgb(107 114 128 / 75%) transparent;
+  scrollbar-width: thin;
+}
+
+.katex-display[data-overflows]::after {
+  content: "Scroll or swipe to view the full equation";
+  display: block;
+  position: sticky;
+  left: 0;
+  margin-top: 1rem;
+  color: rgb(107 114 128);
+  font-family: sans-serif;
+  font-size: 0.75rem;
+  letter-spacing: 0.025em;
+  text-align: center;
+}
+
+.katex-display[data-overflows]:focus-visible {
+  outline: 2px solid rgb(59 130 246);
+  outline-offset: 2px;
+}
+
+.dark .katex-display[data-overflows] {
+  border-color: rgb(156 163 175 / 50%);
+  scrollbar-color: rgb(156 163 175 / 75%) transparent;
+}
+
+.dark .katex-display[data-overflows]::after {
+  color: rgb(156 163 175);
+}
