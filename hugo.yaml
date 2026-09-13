@@ -38,6 +38,10 @@ params:
     email: fabien.dubosson@gmail.com
     image: /images/fabiendubosson.jpg
 
+  math:
+    katex:
+      base: https://cdn.jsdelivr.net/npm/katex@0.18.4/dist
+
   page:
     width: wide
 
