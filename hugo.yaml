@@ -40,7 +40,7 @@ params:
 
   math:
     katex:
-      base: https://cdn.jsdelivr.net/npm/katex@0.18.4/dist
+      base: https://cdn.jsdelivr.net/npm/katex@0.19.1/dist
 
   page:
     width: wide
